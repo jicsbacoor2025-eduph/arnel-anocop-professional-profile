@@ -19,3 +19,17 @@ The page title, description, keywords, and structured metadata include:
 - Arnel B. Anocop Jr., MAEd
 
 Search engines decide whether and when to index the site. Indexing and ranking are not guaranteed.
+
+SITEMAP AND ROBOTS FILES
+- sitemap.xml lists the public homepage for search engines.
+- robots.txt allows crawling and points search engines to the sitemap.
+
+To publish these files, upload BOTH sitemap.xml and robots.txt to the ROOT
+of the GitHub Pages repository, alongside index.html. After GitHub Pages
+updates, check these public URLs in a browser:
+https://jicsbacoor2025-eduph.github.io/arnel-anocop-professional-profile/sitemap.xml
+https://jicsbacoor2025-eduph.github.io/arnel-anocop-professional-profile/robots.txt
+
+Then open Google Search Console > Sitemaps, enter: sitemap.xml
+and click Submit. The sitemap will be processed by Google; submission does
+not guarantee indexing or improved rankings.

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jicsbacoor2025-eduph.github.io/arnel-anocop-professional-profile/sitemap.xml
